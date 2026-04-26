@@ -1,0 +1,371 @@
+method,path,body,single_q,double_q,dashes,braces,spaces,percentages,semicolons,angle_brackets,special_chars,path_length,body_length,badwords_count,class
+GET,/,,0,0,0,0,0,0,0,0,0,1,0,0,good
+GET,/robots.txt,,0,0,0,0,0,0,0,0,0,11,0,0,good
+GET,/style.css,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/images/logo.gif,,0,0,0,0,0,0,0,0,0,16,0,0,good
+GET,/images/header_pic.jpg,,0,0,0,0,0,0,0,0,0,22,0,0,good
+GET,/images/pf_lock.gif,,0,0,0,0,0,0,0,0,0,19,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/login.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=inside_contact.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/feedback.jsp,,0,0,0,0,0,0,0,0,0,13,0,0,good
+GET,/index.jsp?content=personal.htm,,0,0,0,0,0,0,0,0,0,31,0,0,good
+GET,/index.jsp?content=business.htm,,0,0,0,0,0,0,0,0,0,31,0,0,good
+GET,/index.jsp?content=inside.htm,,0,0,0,0,0,0,0,0,0,29,0,0,good
+GET,/index.jsp?content=personal_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp?content=personal_checking.htm,,0,0,0,0,0,0,0,0,0,40,0,0,good
+GET,/index.jsp?content=personal_loans.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=personal_cards.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=personal_investments.htm,,0,0,0,0,0,0,0,0,0,43,0,0,good
+GET,/index.jsp?content=personal_other.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp?content=business_lending.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_retirement.htm,,0,0,0,0,0,0,0,0,0,42,0,0,good
+GET,/index.jsp?content=inside_about.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/cgi.exe,,0,0,0,0,0,0,0,0,0,8,0,0,good
+GET,/index.jsp?content=inside_investor.htm,,0,0,0,0,0,0,0,0,0,38,0,0,good
+GET,/index.jsp?content=inside_press.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/subscribe.jsp,,0,0,0,0,0,0,0,0,0,14,0,0,good
+GET,/index.jsp?content=personal_savings.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp?content=privacy.htm,,0,0,0,0,0,0,0,0,0,30,0,0,good
+GET,/default.jsp?content=security.htm,,0,0,0,0,0,0,0,0,0,33,0,0,good
+GET,/survey_questions.jsp,,0,0,0,0,0,0,0,0,0,21,0,0,good
+GET,/index.jsp?content=security.htm,,0,0,0,0,0,0,0,0,0,31,0,0,good
+GET,/status_check.jsp,,0,0,0,0,0,0,0,0,0,17,0,0,good
+GET,/swagger/index.html,,0,0,0,0,0,0,0,0,0,19,0,0,good
+GET,/search.jsp?query=,,0,0,0,0,0,0,0,0,0,18,0,0,good
+GET,/search.jsp?query=876143,,0,0,0,0,0,0,0,0,0,24,0,0,good
+GET,/index.jsp?content=business_cards.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=business_other.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=privacy.htm,,0,0,0,0,0,0,0,0,0,30,0,0,good
+GET,/login.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/login.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=inside_contact.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/disclaimer.htm?url=http%3a%2f%2fwww.netscape.com,,0,0,0,0,0,0,0,0,0,43,0,0,good
+GET,/index.jsp?content=inside_contact.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/disclaimer.htm?url=http%3a%2f%2fwww.microsoft.com,,0,0,0,0,0,0,0,0,0,44,0,0,good
+GET,/feedback.jsp,,0,0,0,0,0,0,0,0,0,13,0,0,good
+POST,/sendFeedback,cfile=comments.txt&name=pogilOiF&email_addr=875703&subject=875703&comments=875703&submit=+Submit+,0,0,0,0,2,0,0,0,0,13,97,0,good
+GET,/index.jsp?content=inside.htm,,0,0,0,0,0,0,0,0,0,29,0,0,good
+GET,/index.jsp?content=inside_community.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp?content=inside.htm,,0,0,0,0,0,0,0,0,0,29,0,0,good
+GET,/pr/communityannualreport.pdf,,0,0,0,0,0,0,0,0,0,29,0,0,good
+GET,/index.jsp?content=personal_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp?content=inside_contact.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/my%20documents/JohnSmith/Bank%20Site%20Documents/grouplife.htm,,0,0,0,0,3,0,0,0,0,57,0,0,good
+GET,/index.jsp?content=business_retirement.htm,,0,0,0,0,0,0,0,0,0,42,0,0,good
+GET,/retirement.htm,,0,0,0,0,0,0,0,0,0,15,0,0,good
+GET,/index.jsp?content=inside_about.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=inside_executives.htm,,0,0,0,0,0,0,0,0,0,40,0,0,good
+GET,/index.jsp?content=inside_about.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=inside_community.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp?content=inside_about.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/inside_points_of_interest.htm,,0,0,0,0,0,0,0,0,0,30,0,0,good
+GET,/index.jsp?content=inside_press.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=pr%2f20061109.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_press.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=pr%2f20061005.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_press.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=pr%2f20060928.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_press.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=pr%2f20060921.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_press.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=pr%2f20060817.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_press.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=pr%2f20060720.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_press.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=pr%2f20060518.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_press.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=pr%2f20060413.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_jobs.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_benefits.htm,,0,0,0,0,0,0,0,0,0,38,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_internships.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_trainee.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/Privacypolicy.jsp?sec=Careers&template=US,,0,0,0,0,0,0,0,0,0,42,0,0,good
+GET,/subscribe.jsp,,0,0,0,0,0,0,0,0,0,14,0,0,good
+POST,/doSubscribe,txtEmail=&btnSubmit=Subscribe,0,0,0,0,0,0,0,0,0,12,29,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/subscribe.jsp,,0,0,0,0,0,0,0,0,0,14,0,0,good
+POST,/doSubscribe,txtEmail=AokwZTSI@burpcollaborator.net&btnSubmit=Subscribe,0,0,0,0,0,0,0,0,0,12,58,0,good
+GET,/survey_questions.jsp,,0,0,0,0,0,0,0,0,0,21,0,0,good
+GET,/survey_questions.jsp?step=a,,0,0,0,0,0,0,0,0,0,28,0,0,good
+GET,/index.jsp?content=security.htm,,0,0,0,0,0,0,0,0,0,31,0,0,good
+GET,/index.jsp?content=security.htm,,0,0,0,0,0,0,0,0,0,31,0,0,good
+GET,/status_check.jsp,,0,0,0,0,0,0,0,0,0,17,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=personal.htm,,0,0,0,0,0,0,0,0,0,31,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=business.htm,,0,0,0,0,0,0,0,0,0,31,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=personal_checking.htm,,0,0,0,0,0,0,0,0,0,40,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=personal_loans.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=personal_investments.htm,,0,0,0,0,0,0,0,0,0,43,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=business_lending.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/cgi.exe,,0,0,0,0,0,0,0,0,0,8,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=inside_investor.htm,,0,0,0,0,0,0,0,0,0,38,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=personal_savings.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/default.jsp?content=security.htm,,0,0,0,0,0,0,0,0,0,33,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/swagger/index.html,,0,0,0,0,0,0,0,0,0,19,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/search.jsp?query=,,0,0,0,0,0,0,0,0,0,18,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/search.jsp?query=882901,,0,0,0,0,0,0,0,0,0,24,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/feedback.jsp,,0,0,0,0,0,0,0,0,0,13,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=personal_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=business_retirement.htm,,0,0,0,0,0,0,0,0,0,42,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/survey_questions.jsp,,0,0,0,0,0,0,0,0,0,21,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/status_check.jsp,,0,0,0,0,0,0,0,0,0,17,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=inside.htm,,0,0,0,0,0,0,0,0,0,29,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/subscribe.jsp,,0,0,0,0,0,0,0,0,0,14,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=inside_about.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/login.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/subscribe.jsp,,0,0,0,0,0,0,0,0,0,14,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=inside_press.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=inside_contact.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/disclaimer.htm?url=http%3a%2f%2fwww.netscape.com,,0,0,0,0,0,0,0,0,0,43,0,0,good
+GET,/disclaimer.htm?url=http%3a%2f%2fwww.netscape.com,,0,0,0,0,0,0,0,0,0,43,0,0,good
+GET,/index.jsp?content=inside.htm,,0,0,0,0,0,0,0,0,0,29,0,0,good
+GET,/index.jsp?content=inside_community.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp?content=inside_volunteering.htm,,0,0,0,0,0,0,0,0,0,42,0,0,good
+GET,/index.jsp?content=inside.htm,,0,0,0,0,0,0,0,0,0,29,0,0,good
+GET,/index.jsp?content=inside_community.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/pr/communityannualreport.pdf,,0,0,0,0,0,0,0,0,0,29,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/default.jsp,,0,0,0,0,0,0,0,0,0,12,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_jobs.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_jobs.htm&job=ExecutiveAssistant%3aAdministration,,0,0,0,0,0,0,0,0,0,72,0,1,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_jobs.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_jobs.htm&job=Teller%3aConsumaerBanking,,0,0,0,0,0,0,0,0,0,62,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_jobs.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_jobs.htm&job=CustomerServiceRepresentative%3aCustomerService,,0,0,0,0,0,0,0,0,0,84,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_jobs.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_jobs.htm&job=LoyaltyMarketingProgramManager%3aMarketing,,0,0,0,0,0,0,0,0,0,79,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_jobs.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_jobs.htm&job=OperationalRiskManager%3aRiskManagement,,0,0,0,0,0,0,0,0,0,76,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_jobs.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/index.jsp?content=inside_jobs.htm&job=MortgageLendingAccountExecutive%3aSales,,0,0,0,0,0,0,0,0,0,76,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=inside_internships.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=inside_jobs.htm,,0,0,0,0,0,0,0,0,0,34,0,0,good
+GET,/survey_questions.jsp,,0,0,0,0,0,0,0,0,0,21,0,0,good
+GET,/survey_questions.jsp?step=a,,0,0,0,0,0,0,0,0,0,28,0,0,good
+GET,/survey_questions.jsp?step=b,,0,0,0,0,0,0,0,0,0,28,0,0,good
+GET,/index.jsp?content=inside_contact.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/disclaimer.htm?url=http%3a%2f%2fwww.microsoft.com,,0,0,0,0,0,0,0,0,0,44,0,0,good
+GET,/disclaimer.htm?url=http%3a%2f%2fwww.microsoft.com,,0,0,0,0,0,0,0,0,0,44,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=personal.htm,,0,0,0,0,0,0,0,0,0,31,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=business.htm,,0,0,0,0,0,0,0,0,0,31,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=personal_checking.htm,,0,0,0,0,0,0,0,0,0,40,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=personal_loans.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=personal_cards.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=personal_investments.htm,,0,0,0,0,0,0,0,0,0,43,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=personal_other.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=business_lending.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/cgi.exe,,0,0,0,0,0,0,0,0,0,8,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=inside_investor.htm,,0,0,0,0,0,0,0,0,0,38,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/security.htm,,0,0,0,0,0,0,0,0,0,13,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/login.jsp,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/feedback.jsp,,0,0,0,0,0,0,0,0,0,13,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=personal_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=business_cards.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=business_retirement.htm,,0,0,0,0,0,0,0,0,0,42,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=business_other.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=inside_contact.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=inside_about.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=inside.htm,,0,0,0,0,0,0,0,0,0,29,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=inside_press.htm,,0,0,0,0,0,0,0,0,0,35,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=inside_careers.htm,,0,0,0,0,0,0,0,0,0,37,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_insurance.htm,,0,0,0,0,0,0,0,0,0,41,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+GET,/high_yield_investments.htm,,0,0,0,0,0,0,0,0,0,27,0,0,good
+GET,/index.jsp?content=business_deposit.htm,,0,0,0,0,0,0,0,0,0,39,0,0,good
+POST,/api/login,"{""username"": ""alice"", ""password"": ""pass123""}",0,8,0,0,3,0,0,0,0,10,44,0,good
+POST,/api/login,"{""username"": ""bob"", ""password"": ""mypassword""}",0,8,0,0,3,0,0,0,0,10,45,0,good
+POST,/api/login,"{""username"": ""charlie"", ""password"": ""secret""}",0,8,0,0,3,0,0,0,0,10,45,0,good
+POST,/login,"{""user"": ""admin"", ""pass"": ""admin123""}",0,8,0,0,3,0,0,0,0,6,37,0,good
+POST,/auth/login,"{""email"": ""user@example.com"", ""password"": ""p4ssw0rd""}",0,8,0,0,3,0,0,0,0,11,53,0,good
+POST,/api/register,"{""username"": ""newuser"", ""email"": ""new@example.com"", ""password"": ""welcome1""}",0,12,0,0,5,0,0,0,0,13,75,0,good
+POST,/register,"{""name"": ""John Doe"", ""email"": ""john@example.com""}",0,8,0,0,4,0,0,0,0,9,49,0,good
+POST,/api/comment,"{""text"": ""Great product!"", ""rating"": 5}",0,6,0,0,4,0,0,0,0,12,39,0,good
+POST,/api/comment,"{""text"": ""Really enjoyed this, will buy again."", ""rating"": 4}",0,6,0,0,8,0,0,0,0,12,61,0,good
+POST,/feedback,"{""message"": ""The service was excellent."", ""name"": ""Alice""}",0,8,0,0,6,0,0,0,0,9,58,0,good
+POST,/api/review,"{""review"": ""Amazing quality, fast delivery!"", ""stars"": 5}",0,6,0,0,6,0,0,0,0,11,57,0,good
+POST,/api/search,"{""query"": ""blue widget"", ""page"": 1, ""limit"": 20}",0,8,0,0,6,0,0,0,0,11,48,0,good
+POST,/search,"{""q"": ""laptop stand"", ""category"": ""electronics""}",0,8,0,0,4,0,0,0,0,7,48,0,good
+PUT,/api/user/1,"{""name"": ""Alice Smith"", ""email"": ""alice@example.com""}",0,8,0,0,4,0,0,0,0,11,53,0,good
+PUT,/api/profile,"{""bio"": ""Software developer from NYC."", ""location"": ""New York""}",0,8,0,0,7,0,0,0,0,12,63,0,good
+POST,/api/profile/update,"{""display_name"": ""Alice"", ""timezone"": ""UTC""}",0,8,0,0,3,0,0,0,0,19,44,1,good
+POST,/api/data,"{""key"": ""value"", ""count"": 10}",0,6,0,0,3,0,0,0,0,9,29,0,good
+POST,/api/items,"{""name"": ""New Item"", ""price"": 9.99, ""stock"": 100}",0,8,0,0,6,0,0,0,0,10,49,0,good
+POST,/api/orders,"{""product_id"": 42, ""quantity"": 2, ""address"": ""123 Main St""}",0,8,0,0,7,0,0,0,0,11,59,0,good
+POST,/api/contact,"{""name"": ""Bob"", ""email"": ""bob@example.com"", ""message"": ""Please help me.""}",0,12,0,0,7,0,0,0,0,12,73,0,good
+GET,/,,0,0,0,0,0,0,0,0,0,1,0,0,good
+GET,/index.html,,0,0,0,0,0,0,0,0,0,11,0,0,good
+GET,/home,,0,0,0,0,0,0,0,0,0,5,0,0,good
+GET,/api,,0,0,0,0,0,0,0,0,0,4,0,0,good
+GET,/health,,0,0,0,0,0,0,0,0,0,7,0,0,good
+GET,/status,,0,0,0,0,0,0,0,0,0,7,0,0,good
+POST,/identity/api/auth/login,"{""email"": ""user@example.com"", ""password"": ""Pass@1234!""}",0,8,0,0,3,0,0,0,0,24,55,0,good
+POST,/identity/api/auth/login,"{""email"": ""alice@test.com"", ""password"": ""Alice@123$""}",0,8,0,0,3,0,0,0,0,24,53,0,good
+POST,/identity/api/auth/login,"{""email"": ""bob@gmail.com"", ""password"": ""Bob#Secure99""}",0,8,0,0,3,0,0,0,0,24,54,0,good
+POST,/identity/api/auth/login,"{""email"": ""charlie@company.org"", ""password"": ""Ch@rlie!2024""}",0,8,0,0,3,0,0,0,0,24,60,0,good
+POST,/api/auth/login,"{""email"": ""admin@site.com"", ""password"": ""Admin@Pass1""}",0,8,0,0,3,0,0,0,0,15,54,0,good
+POST,/identity/api/auth/signup,"{""name"": ""Alice Smith"", ""email"": ""alice@example.com"", ""number"": ""9876543210"", ""password"": ""Alice@123$""}",0,16,0,0,8,0,0,0,0,25,103,0,good
+POST,/identity/api/auth/signup,"{""name"": ""Bob Jones"", ""email"": ""bob@example.com"", ""number"": ""8765432109"", ""password"": ""Bob@Secure1!""}",0,16,0,0,8,0,0,0,0,25,101,0,good
+POST,/identity/api/auth/signup,"{""name"": ""Test User"", ""email"": ""test@test.com"", ""number"": ""9123456789"", ""password"": ""Test@1234$""}",0,16,0,0,8,0,0,0,0,25,97,0,good
+POST,/register,"{""name"": ""John Doe"", ""email"": ""john@example.com"", ""password"": ""John#2024!""}",0,12,0,0,6,0,0,0,0,9,75,0,good
+POST,/identity/api/auth/forget-password,"{""email"": ""user@example.com""}",0,4,0,0,1,0,0,0,0,34,29,0,good
+POST,/identity/api/auth/v3/check-otp,"{""email"": ""user@example.com"", ""otp"": ""123456"", ""password"": ""NewPass@123$""}",0,12,0,0,5,0,0,0,0,31,74,0,good
+POST,/identity/api/auth/v3/check-otp,"{""email"": ""alice@test.com"", ""otp"": ""654321"", ""password"": ""Reset@Pass1!""}",0,12,0,0,5,0,0,0,0,31,72,0,good
+GET,/identity/api/v2/user/dashboard,,0,0,0,0,0,0,0,0,0,31,0,0,good
+PUT,/identity/api/v2/user/2,"{""name"": ""Alice Smith"", ""email"": ""alice@example.com"", ""number"": ""9876543210""}",0,12,0,0,6,0,0,0,0,23,77,0,good
+GET,/identity/api/v2/vehicle/vehicles,,0,0,0,0,0,0,0,0,0,33,0,0,good
+POST,/api/login,"{""email"": ""user@domain.com"", ""password"": ""MyP@ss123!""}",0,8,0,0,3,0,0,0,0,10,54,0,good
+POST,/api/register,"{""email"": ""new@domain.com"", ""password"": ""New@Pass99#"", ""name"": ""New User"", ""phone"": ""9000000000""}",0,16,0,0,8,0,0,0,0,13,97,0,good
+POST,/api/login,"{""username"": ""alice"", ""password"": ""pass123""}",0,8,0,0,3,0,0,0,0,10,44,0,good
+POST,/api/login,"{""username"": ""bob"", ""password"": ""mypassword""}",0,8,0,0,3,0,0,0,0,10,45,0,good
+POST,/api/comment,"{""text"": ""Great product!"", ""rating"": 5}",0,6,0,0,4,0,0,0,0,12,39,0,good
+POST,/api/comment,"{""text"": ""Nice item"", ""rating"": 4}",0,6,0,0,4,0,0,0,0,12,34,0,good
+POST,/api/search,"{""query"": ""blue widget"", ""page"": 1}",0,6,0,0,4,0,0,0,0,11,35,0,good
+GET,/,,0,0,0,0,0,0,0,0,0,1,0,0,good
+GET,/login,,0,0,0,0,0,0,0,0,0,6,0,0,good
+GET,/register,,0,0,0,0,0,0,0,0,0,9,0,0,good
+GET,/dashboard,,0,0,0,0,0,0,0,0,0,10,0,0,good
+GET,/community/api/v2/community/posts/recent?limit=30&offset=0,,0,0,0,0,0,0,0,0,0,58,0,0,good
+POST,/community/api/v2/community/posts,"{""title"": ""Hello"", ""content"": ""This is a test post.""}",0,0,0,0,7,0,0,0,0,33,53,0,good
+POST,/community/api/v2/community/posts/abc123/comment,"{""content"": ""Nice post!""}",0,0,0,0,2,0,0,0,0,48,25,0,good
+POST,/auth/signin,"{""email"": ""admin@site.com"", ""password"": ""Admin@Pass1""}",0,0,0,0,3,0,0,0,0,12,54,0,good
+POST,/signup,"{""name"": ""Bob Jones"", ""email"": ""bob@example.com"", ""password"": ""Bob@Secure1!""}",0,0,0,0,6,0,0,0,0,7,77,0,good
+POST,/api/auth/signup,"{""name"": ""John Doe"", ""email"": ""john@example.com"", ""password"": ""John#2024!""}",0,0,0,0,6,0,0,0,0,16,75,0,good
+POST,/forgot-password,"{""email"": ""user@example.com""}",0,0,0,0,1,0,0,0,0,16,29,0,good
+POST,/api/reset-password,"{""email"": ""user@example.com"", ""token"": ""abc123"", ""password"": ""NewPass@123$""}",0,0,0,0,5,0,0,0,0,19,76,0,good
+POST,/api/verify-otp,"{""email"": ""alice@test.com"", ""otp"": ""654321""}",0,0,0,0,3,0,0,0,0,15,44,0,good
+GET,/profile,,0,0,0,0,0,0,0,0,0,8,0,0,good
+GET,/account,,0,0,0,0,0,0,0,0,0,8,0,0,good
+GET,/api/users/me,,0,0,0,0,0,0,0,0,0,13,0,0,good
+PUT,/api/users/2,"{""name"": ""Alice Smith"", ""email"": ""alice@example.com""}",0,0,0,0,4,0,0,0,0,12,53,0,good
+PUT,/settings,"{""theme"": ""dark"", ""language"": ""en""}",0,0,0,0,3,0,0,0,0,9,35,0,good
+GET,/about,,0,0,0,0,0,0,0,0,0,6,0,0,good
+GET,/contact,,0,0,0,0,0,0,0,0,0,8,0,0,good
+GET,/products,,0,0,0,0,0,0,0,0,0,9,0,0,good
+GET,/products/123,,0,0,0,0,0,0,0,0,0,13,0,0,good
+GET,/blog,,0,0,0,0,0,0,0,0,0,5,0,0,good
+GET,/faq,,0,0,0,0,0,0,0,0,0,4,0,0,good
+GET,/search?q=blue+shoes,,0,0,0,0,1,0,0,0,0,20,0,0,good
+GET,/api/products?category=electronics&page=1,,0,0,0,0,0,0,0,0,0,41,0,0,good
+POST,/contact,"{""name"": ""Jane"", ""email"": ""jane@test.com"", ""message"": ""I have a question about your product.""}",0,0,0,0,11,0,0,0,0,8,94,0,good
+POST,/api/comments,"{""text"": ""Great product!"", ""rating"": 5}",0,0,0,0,4,0,0,0,0,13,39,0,good
+POST,/api/posts,"{""title"": ""Hello World"", ""content"": ""This is a test post.""}",0,0,0,0,8,0,0,0,0,10,59,0,good
+GET,/api/data,,0,0,0,0,0,0,0,0,0,9,0,0,good
+GET,/api/items?limit=20&offset=0,,0,0,0,0,0,0,0,0,0,28,0,0,good
+DELETE,/api/cart/5,,0,0,0,0,0,0,0,0,0,11,0,0,good
+GET,/static/css/style.css,,0,0,0,0,0,0,0,0,0,21,0,0,good
+GET,/images/logo.png,,0,0,0,0,0,0,0,0,0,16,0,0,good
+GET,/favicon.ico,,0,0,0,0,0,0,0,0,0,12,0,0,good
